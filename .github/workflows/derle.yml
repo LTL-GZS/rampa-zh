@@ -20,6 +20,13 @@ jobs:
 
       - uses: Swatinem/rust-cache@v2
 
+      - name: larp 源码（用来编译 rampa_tuslar.dll：键盘按键图标 + xinput1_4 模组加载器）
+        shell: pwsh
+        run: |
+          # build.rs 找的是仓库同级的 ../larp-src，缺了就只能降级成没有该 DLL 的构建
+          git clone --depth 1 https://github.com/larpcity/larp.git "$env:GITHUB_WORKSPACE\..\larp-src"
+          if (-not (Test-Path "$env:GITHUB_WORKSPACE\..\larp-src\crates\larp-core\Cargo.toml")) { throw "larp 源码目录结构变了" }
+
       - name: 语言包校验（zh_CN 必须全覆盖、占位符一致）
         shell: pwsh
         run: |
