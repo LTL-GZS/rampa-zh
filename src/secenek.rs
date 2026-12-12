@@ -218,13 +218,13 @@ pub fn deger_adi(e: &Ek, v: &str) -> String {
         if let Ok(n) = v.parse::<usize>() {
             let en = crate::dil::en();
             return match crate::baslat::monitorler().get(n.wrapping_sub(1)) {
-                Some((w, h, bir)) => format!("{n} · {w}×{h}{}", if *bir { if en { " (main)" } else { " (ana)" } } else { "" }),
-                None => format!("{n} · {}", if en { "not connected" } else { "bağlı değil" }),
+                Some((w, h, bir)) => format!("{n} · {w}×{h}{}", if *bir { if en { crate::zh::metin(" (main)") } else { " (ana)".to_string() } } else { String::new() }),
+                None => format!("{n} · {}", if en { crate::zh::metin("not connected") } else { "bağlı değil".to_string() }),
             };
         }
     }
     let d = e.degerler.iter().find(|d| d.0 == v).unwrap_or(&e.degerler[0]);
-    if crate::dil::en() { d.2 } else { d.1 }.into()
+    crate::zh::metin(if crate::dil::en() { d.2 } else { d.1 }).into()
 }
 
 /// Bir değer yazar: Rampa'nınkiler `a.ek`'e (çağıran kaydeder), Gimzzy'ninkiler options.ini'ye.

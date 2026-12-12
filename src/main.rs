@@ -4,6 +4,7 @@
 #[macro_use]
 extern crate dil_makro; // t!("türkçe", "english", ..)
 mod dil;
+mod zh; // zh_CN: 数据表（设置名/选项/预设/模组介绍）的中文层
 mod ayar;
 mod denetle;
 mod bakim;
@@ -616,11 +617,11 @@ fn modlar_yaz(ui: &AppWindow, d: &Durum) {
             kategori: t.kategori,
             renk: mod_renk(t.renk_hex),
             simge: mod_simge(t.id).into(),
-            aciklama: if ing { t.aciklama_en } else { t.aciklama_tr }.into(),
+            aciklama: if ing { zh::metin(t.aciklama_en) } else { t.aciklama_tr.to_string() }.into(),
             uyari: if md.paketin {
                 t!("Bu paket bunu kendisi getiriyor: Rampa güncellemez, kaldırmaz, kapatmaz. Paket güncellenince o da güncellenir.",
                    "This package ships it itself: Rampa does not update, remove or disable it. It updates with the package.")
-            } else if ing { t.uyari_en.into() } else { t.uyari_tr.into() }.into(),
+            } else if ing { zh::metin(t.uyari_en).into() } else { t.uyari_tr.into() }.into(),
             paketin: md.paketin,
             kurulu: md.kurulu,
             pasif: md.pasif,
@@ -769,16 +770,16 @@ fn yetiskin_kartlar(d: &Durum) -> Vec<ToplulukMod> {
             let hal = d.yetiskin_hal.get(y.id()).copied().flatten();
             let (ad, yazar, aciklama) = match y {
                 Yama::Mandy => ("Mandy Nude Mod", "SloppyBro",
-                    if ing { "Changes only Mandy's appearance catalogue: her clothes become bare skin with her own textures. No mesh is touched, nobody else changes." }
-                    else { "Yalnız Mandy'nin görünüm kataloğunu değiştirir: kıyafetleri kendi ten dokusuyla çıplak olur. Hiçbir modele dokunmaz, başka karakter değişmez." }),
+                    if ing { zh::metin("Changes only Mandy's appearance catalogue: her clothes become bare skin with her own textures. No mesh is touched, nobody else changes.") }
+                    else { "Yalnız Mandy'nin görünüm kataloğunu değiştirir: kıyafetleri kendi ten dokusuyla çıplak olur. Hiçbir modele dokunmaz, başka karakter değişmez.".to_string() }),
                 Yama::Lucia => ("Lucia Nude Mod 2.0", "Doinkerz",
-                    if ing { "Lucia is bare while she wears the leopard ribbon-tie bikini and the thong bottoms. Everything else renders normally." }
-                    else { "Lucia leopar desenli bağcıklı bikiniyi ve tangayı giydiğinde çıplak görünür. Diğer her şey normal çizilir." }),
+                    if ing { zh::metin("Lucia is bare while she wears the leopard ribbon-tie bikini and the thong bottoms. Everything else renders normally.") }
+                    else { "Lucia leopar desenli bağcıklı bikiniyi ve tangayı giydiğinde çıplak görünür. Diğer her şey normal çizilir.".to_string() }),
             };
             let uyari = if ing {
-                "Patches the game's packs.rpf in place (1.0.2.1 only): the original bytes are backed up, Remove puts them back. It applies to every port using this game folder."
+                zh::metin("Patches the game's packs.rpf in place (1.0.2.1 only): the original bytes are backed up, Remove puts them back. It applies to every port using this game folder.")
             } else {
-                "Oyunun packs.rpf dosyasını yerinde yamalar (yalnız 1.0.2.1): aslı yedeklenir, Kaldır geri koyar. Bu oyun klasörünü kullanan tüm portlarda geçerli olur."
+                "Oyunun packs.rpf dosyasını yerinde yamalar (yalnız 1.0.2.1): aslı yedeklenir, Kaldır geri koyar. Bu oyun klasörünü kullanan tüm portlarda geçerli olur.".to_string()
             };
             let cakisma = match (&arsiv, hal) {
                 (None, _) => t!("Oyun klasöründe packs.rpf bulunamadı: Oyna sayfasından oyun klasörünü seç.", "packs.rpf not found in the game folder: pick the game folder on the Play page."),
@@ -1394,7 +1395,7 @@ fn onayar_simdi(d: &Durum) -> Option<usize> {
 
 fn onayar_gorunen(i: usize) -> String {
     let o = &grafik::ONAYAR[i];
-    if dil::en() { o.ad_en.into() } else { o.ad.into() }
+    if dil::en() { zh::metin(o.ad_en) } else { o.ad.to_string() }
 }
 
 /// Geçmişte saklanan ad (Türkçe) → ekrandaki ad.
@@ -2084,7 +2085,7 @@ fn grafik_yaz(ui: &AppWindow, d: &Durum) {
             let o = &grafik::ONAYAR[i];
             OnayarKart {
                 ad: onayar_gorunen(i).into(),
-                ozet: if dil::en() { o.ozet_en } else { o.ozet }.into(),
+                ozet: if dil::en() { zh::metin(o.ozet_en) } else { o.ozet.to_string() }.into(),
                 fps: fps_metin(&t).into(),
                 aralik: format!("{:.0}–{:.0} fps", t.alt, t.ust).into(),
                 olculen: t.olculen,
@@ -2175,8 +2176,8 @@ fn grafik_yaz(ui: &AppWindow, d: &Durum) {
             let v = secenek::deger(p, &d.ayar, e);
             GrafikSatir {
                 anahtar: e.id.into(),
-                ad: if dil::en() { e.ad.1 } else { e.ad.0 }.into(),
-                aciklama: if dil::en() { e.ac.1 } else { e.ac.0 }.into(),
+                ad: if dil::en() { zh::metin(e.ad.1) } else { e.ad.0.to_string() }.into(),
+                aciklama: if dil::en() { zh::metin(e.ac.1) } else { e.ac.0.to_string() }.into(),
                 deger: secenek::deger_adi(e, &v).into(),
                 farkli: v != e.degerler[0].0,
                 baslik: false,
@@ -2193,7 +2194,7 @@ fn grafik_yaz(ui: &AppWindow, d: &Durum) {
     ui.set_grafik_satirlar(model(ana));
     let mut tum = Vec::new();
     for (gi, (tr, en)) in tablo::GRUPLAR.iter().enumerate() {
-        tum.push(GrafikSatir { anahtar: "".into(), ad: if dil::en() { en } else { tr }.to_uppercase().into(), aciklama: "".into(),
+        tum.push(GrafikSatir { anahtar: "".into(), ad: if dil::en() { zh::metin(en) } else { tr.to_string() }.to_uppercase().into(), aciklama: "".into(),
                                deger: "".into(), farkli: false, baslik: true });
         if gi == 0 {
             tum.push(kare_satir.clone());
@@ -2321,7 +2322,7 @@ fn tk_yaz(ui: &AppWindow, d: &Durum) {
             sayac[k] += 1;
             let yari = (toplam[k] + 1) / 2;
             TkSatir {
-                ad: if en { b.en } else { b.tr }.into(),
+                ad: if en { zh::metin(b.en) } else { b.tr.to_string() }.into(),
                 tus: tuslar[i].as_deref().map_or("—".into(), truekeys::gorunen).into(),
                 cakisma: cak[i],
                 native: b.native(),
@@ -4000,7 +4001,7 @@ fn grafik_degistir(ui: &AppWindow, anahtar: &str, yon: i32) {
         dd.ayar.yaz();
         match sonuc {
             Ok(()) => {
-                let ad = if dil::en() { e.ad.1 } else { e.ad.0 };
+                let ad = if dil::en() { zh::metin(e.ad.1) } else { e.ad.0.to_string() };
                 ui.set_grafik_mesaj(t!("{}: {}. Oyunu bir sonraki açışında geçerli.", "{}: {}. Applies the next time you start the game.",
                                        ad, secenek::deger_adi(e, yeni)).into());
                 ui.set_grafik_mesaj_hata(false);

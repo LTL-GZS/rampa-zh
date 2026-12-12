@@ -224,7 +224,7 @@ pub fn yaz(oyun_dir: &Path, metin: &str) -> std::io::Result<()> {
 /// Ekranda: "Num8" → "Num 8", "LShift" → "Sol Shift", "Mouse1" → "Sol tık".
 pub fn gorunen(tus: &str) -> String {
     let en = crate::dil::en();
-    let s = |tr: &str, e: &str| if en { e.to_string() } else { tr.to_string() };
+    let s = |tr: &str, e: &str| if en { crate::zh::metin(e) } else { tr.to_string() };
     match tus {
         "Mouse1" => s("Sol tık", "Left click"),
         "Mouse2" => s("Sağ tık", "Right click"),

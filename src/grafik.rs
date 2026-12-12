@@ -588,8 +588,17 @@ pub fn satirlar_exe(dosya: &Path, exe: Option<&Path>) -> Vec<Satir> {
         Satir {
             anahtar: t.anahtar,
             bolum: t.bolum,
-            ad: if en { t.en.to_string() } else { t.ad.to_string() },
-            aciklama: if en {
+            // zh_CN: 设置名/说明按 anahtar 查中文表（见 zh.rs），其它语言与上游一致
+            ad: if let Some((a, _)) = crate::zh::ayar(t.anahtar) {
+                a.to_string()
+            } else if en {
+                t.en.to_string()
+            } else {
+                t.ad.to_string()
+            },
+            aciklama: if let Some((_, a)) = crate::zh::ayar(t.anahtar) {
+                a.to_string()
+            } else if en {
                 d.map(|d| d.aciklama.split(". ").next().unwrap_or("").trim_end_matches('.').to_string()).filter(|s| !s.is_empty())
                     .or_else(|| kat(t.anahtar).map(|g| ilk_cumle(&g.aciklama)))
                     .unwrap_or_default()
@@ -646,6 +655,10 @@ fn ilk_cumle(s: &str) -> String {
 
 /// Değerin ekranda okunuşu.
 pub fn deger_adi(v: &str) -> String {
+    crate::zh::metin(&deger_adi_ham(v))
+}
+
+fn deger_adi_ham(v: &str) -> String {
     let en = crate::dil::en();
     match v {
         "default" => if en { "Game's own" } else { "Oyunun kendi" }.into(),
