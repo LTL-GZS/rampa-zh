@@ -14,7 +14,9 @@ use std::fs;
 use std::path::{Path, PathBuf};
 
 /// Kod lordon1a/rampa'da; sürümler ayrı repoda (imzalı rampa.exe + .sig, bilgi için kaynak zip).
-pub const REPO: &str = "lordon1a/rampa-surumler";
+/// zh_CN çatalı: kendi sürüm deposuna bakar; orada imzalı rampa.exe olmadığı için resmi sürüm
+/// kendiliğinden kurulmaz (Çince exe'nin üzerine Türkçe sürüm yazılmasın).
+pub const REPO: &str = "LTL-GZS/rampa-zh";
 pub const EXE: &str = "rampa.exe";
 pub const IMZA: &str = "rampa.exe.sig";
 pub const SURUM: &str = env!("CARGO_PKG_VERSION");

@@ -18,10 +18,12 @@ pub enum Dil {
     It,
     Pl,
     Ru,
+    ZhCn,
 }
 
 /// Ayarlar sayfasındaki sıra.
-pub const HEPSI: [Dil; 9] = [Dil::En, Dil::Tr, Dil::Es, Dil::PtBr, Dil::De, Dil::Fr, Dil::It, Dil::Pl, Dil::Ru];
+pub const HEPSI: [Dil; 10] =
+    [Dil::En, Dil::Tr, Dil::Es, Dil::PtBr, Dil::De, Dil::Fr, Dil::It, Dil::Pl, Dil::Ru, Dil::ZhCn];
 
 impl Dil {
     /// po klasörü ve rampa.ini değeri.
@@ -36,6 +38,7 @@ impl Dil {
             Dil::It => "it",
             Dil::Pl => "pl",
             Dil::Ru => "ru",
+            Dil::ZhCn => "zh_CN",
         }
     }
 
@@ -51,6 +54,7 @@ impl Dil {
             Dil::It => "Italiano",
             Dil::Pl => "Polski",
             Dil::Ru => "Русский",
+            Dil::ZhCn => "简体中文",
         }
     }
 
@@ -99,6 +103,7 @@ pub fn kimlikten(birincil: u16) -> Dil {
         0x10 => Dil::It,
         0x15 => Dil::Pl,
         0x19 | 0x22 | 0x23 => Dil::Ru, // Rusça, Ukraynaca, Belarusça
+        0x04 => Dil::ZhCn, // Çince (basitleştirilmiş)
         _ => Dil::En,
     }
 }
@@ -135,6 +140,6 @@ mod testler {
         assert_eq!(kimlikten(0x1F), Dil::Tr);
         assert_eq!(kimlikten(0x0416 & 0x3FF), Dil::PtBr);
         assert_eq!(kimlikten(0x22), Dil::Ru);
-        assert_eq!(kimlikten(0x04), Dil::En); // Çince: henüz yok, İngilizce
+        assert_eq!(kimlikten(0x04), Dil::ZhCn);
     }
 }

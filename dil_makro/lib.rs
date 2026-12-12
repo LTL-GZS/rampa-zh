@@ -23,6 +23,7 @@ const DILLER: &[(&str, &str)] = &[
     ("it", "It"),
     ("pl", "Pl"),
     ("ru", "Ru"),
+    ("zh_CN", "ZhCn"),
 ];
 
 struct Girdi {

@@ -16,9 +16,9 @@ import re
 import sys
 
 KOK = pathlib.Path(__file__).resolve().parent.parent
-DILLER = ["es", "pt_BR", "de", "fr", "it", "pl", "ru"]
+DILLER = ["es", "pt_BR", "de", "fr", "it", "pl", "ru", "zh_CN"]
 ADLAR = {"es": "Español", "pt_BR": "Português (Brasil)", "de": "Deutsch", "fr": "Français",
-         "it": "Italiano", "pl": "Polski", "ru": "Русский"}
+         "it": "Italiano", "pl": "Polski", "ru": "Русский", "zh_CN": "简体中文"}
 YOK = "#. ceviri: yok"
 
 

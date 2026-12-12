@@ -1,0 +1,1435 @@
+0| (Crashed at: {})
+1| Below 30, FG adds noticeable lag.
+2| Note: DLSS frame generation only works on RTX 40/50.
+3| Note: your card doesn't support DLSS, pick FSR.
+4| Note: your card has {:.0} GB, this limit is bigger than your card.
+5| With frame generation (FG) you see ~{:.0} fps; input still feels like {:.0} fps.
+6| Frame generation needs an upscaler: set it to {}.
+7| {:.0} GB of graphics memory: set the graphics memory limit to {:.0} GB in Graphics.
+8| Your card can't do DLSS frame generation: set the generator to FSR.
+9| NVIDIA shader memory isn't set either: set it on the System page, it stops most crashes.
+10| Numpad keys need NumLock on; no numpad? Assign other keys here.
+11| s
+12| {:.0} GB RAM: expect freezes in the city after the prison; close background apps while playing.
+13| {} was turned off (same dxgi.dll slot, the game loads only one); turn it back on with its card switch.
+14| Frame generation can't work without an upscaler: turned it off too.
+15|\"Turn on\" sets frame generation to DLSS 3x; nothing else is installed.
+16|Install Kerosene, Protagonist Swap, Menyoo DX12, VISE or frame generation mods in one click from the \"All\" tab.
+17|No lines contain \"{}\".
+18|{}%
+19|+18 · Adult content
+20|1 freeze
+21|1 s
+22|I AM OVER 18
+23|30-second hang watchdog (0xC0000005): a frame or shader compile stalled for over 30 s. Press Play again, compiled shaders are kept. If it happens mid-game, close heavy background apps.
+24|Could not open 7z archive: {e}
+25|Could not read 7z archive: {e}
+26|8–10 GB
+27|Series S on 8–10 GB cards, Series X on 12 GB and up.
+28|STEP {} / 2
+29|FRAMEWORK
+30|AMD support is untested · use larp-amd if issues occur
+31|Gimzzy crashes on AMD GPUs · install larp-amd
+32|Downloading larp-amd for your AMD GPU (settings and saves are kept).
+33|AMD larp package
+34|Opened the AMD driver download page.
+35|AMD driver
+36|AMD build installed · NVIDIA GPUs need official larp
+37|a CNF port that runs on AMD and NVIDIA
+38|A CNF port that runs on AMD and NVIDIA, with its own launcher settings.
+39|Switch to AMD
+40|SETTINGS
+41|The name can be at most {} characters.
+42|The name can't contain | = ;
+43|Aktar
+44|No shader/pipeline files were found to import.
+45|No old installs found outside your active package.
+46|Your active package and game files are never touched. Only old larp/Gimzzy folders and zips are listed.
+47|Stream budget (stream_budget)
+48|Stream budget already set
+49|Stream budget: {}. Applies the next time you start the game.{}
+50|Streaming hitch
+51|Main settings
+52|Anonymous user count
+53|Your antivirus blocked a game file. Add the port folder to its exclusions and reinstall the package.
+54|Searching…
+55|Interface size
+56|Vehicle camera follow on (TrueKeys): the camera swings back behind the vehicle when you leave the mouse. Applies in game within a second.
+57|Vehicle camera follow off (TrueKeys): the camera stays where you leave the mouse.
+58|In a vehicle
+59|In a vehicle, W accelerates and S brakes and reverses. When off, you drive with a controller.
+60|Center camera in vehicles
+61|Arguments
+62|Background recording (Game Bar)
+63|Couldn't turn off background recording.
+64|Background recording already off
+65|In the background
+66|Background RAM hogs
+67|Using RAM in the background: {}. I'll offer to close them when you press Play.
+68|The archive has bytes I don't recognise (another build or another mod). Left it alone.
+69|The archive has unrecognised bytes (another build or another mod): won't install.
+70|{} was not found in the archive.
+71|Restoring the original…
+72|Config
+73|Settings file
+74|Could not write settings.ini: {e}
+75|Could not unpack the settings code.
+76|The settings code is corrupted (may be truncated).
+77|Invalid settings code (too large).
+78|Could not parse the settings code.
+79|Settings code copied to clipboard: share it on Discord so others can Paste it.
+80|Could not keep your settings profile: {e}
+81|Could not save the setting: {e}
+82|Set
+83|Settings
+84|Settings already work together.
+85|Details
+86|Ayşe added. Click it to switch.
+87|ON · LARP'S OWN
+88|Open
+89|On
+90|Longest open-world freeze {:.1} s. The cause is on the Report page.
+91|The open world wasn't reached: fps is measured only in the world (menus and loading screens don't count).
+92|No larp in the unpacked zip.
+93|The unpacked zip has no vodka.exe or shader-replace.
+94|On: larp's own unlocker, frame generation DLSS 3x. In game, pick 2x-6x in F10 → Frame generation.
+95|Boots
+96|CAN THIS PC RUN THE GAME?
+97|VERSIONS ON THIS PC
+98|Some freezes look like neither shaders nor RAM. If the game and larp are on a hard disk, moving them to an SSD stops loading stutters.
+99|Some freezes are neither shaders nor RAM, and the game is on a hard disk. Moving the game and larp to an SSD stops these loading stutters.
+100|Some freezes are neither shaders nor RAM; the game is on an SSD. Usually the graphics card's memory fills while the world streams in: set \"Graphics memory limit\" one step below your card on the Graphics page, or lower texture detail a step. Browsers and Discord in the background matter too.
+101|Connection dropped: {e}
+102|Connecting…
+103|Another port
+104|You chose another port. Set graphics in that port's own menu.
+105|You picked another port. Presets are only in larp.
+106|You chose another port. Estimates and presets are only for larp.
+107|You chose another port. Set its controls in that port's own menu.
+108|No other saves found. If yours is somewhere else, point to that folder with \"Choose folder…\".
+109|Another folder…
+110|No other packages found.
+111|Other port
+112|Start
+113|Expected FPS
+114|Memory access violation (0xC0000005). Caused by VRAM/RAM exhaustion, a clashing mod (dxgi.dll/winmm.dll), or wrong build/driver (AMD needs larp-amd; NVIDIA needs shader heap).
+115|Ran out of memory. Close background apps and pick a lower preset in Graphics.
+116|Looking for other saves on this PC…
+117|Your PC:
+118|One step left
+119|A region could not be patched; left it alone.
+120|Don't ask again, remember my choice
+121|A download is already running.
+122|A mod DLL failed to initialize (0xC0000142: OptiScaler / dxgi.dll / winmm.dll). Disable the installed mod on the Mods page and try again.
+123|Press a key (Esc: cancel).
+124|Press a key or mouse button (Esc: cancel).
+125|One thing left: {} ({}). You can play without fixing it.
+126|Pick one: most use the same file and clash.
+127|Free RAM
+128|Low free RAM
+129|Enough free RAM ({})
+130|Only {} of RAM is free. This game needs a lot; when RAM runs out it freezes for seconds. These use {} in the background:
+131|This MFG Unlocker came with your larp package, Rampa didn't add it; not deleting it.
+132|That's the default profile's name; pick another one.
+133|A profile with that name already exists.
+134|Not enough graphics memory ({:.0} GB) or RAM ({:.0} GB) for this preset: expect stutter, {} is smoother.
+135|This settings code is from a newer Rampa version.
+136|Without it the game stutters while preparing shaders and may crash after a while. larp applies the same fix the community does with NVIDIA Profile Inspector; Windows asks once for permission.
+137|Not installed on this PC. Download it below in one click.
+138|This is a VISE plugin: install VISE from Mods first (or turn it on if it is off).
+139|No measured sessions for this filter. Play at least a minute in the open world with a port and its bar shows up here.
+140|This save has no download link.
+141|That folder is not a valid old larp package.
+142|I found no larp save in that folder.
+143|This folder contains game files and will not be deleted for safety.
+144|No shader/pipeline cache found in that folder. Pick an older larp/Gimzzy/Vertex folder or its cache folder.
+145|All shader/pipeline files ({}) from that folder are already present.
+146|This larp package ships with MFG Unlocker. Rampa launches the game with it.
+147|This larp package comes with MFG Unlocker; Rampa uses it, no need to install again.
+148|An official larp was written into this larp-dilih folder (an old Rampa bug): as it is, it isn't dilih and has no shader prep. Reinstalling larp-dilih first; press Play when it's done.
+149|An official larp update was wrongly written into this larp-dilih folder (Rampa's bug, sorry). Reinstalling larp-dilih into a clean folder; your settings, saves and mods move over.
+150|No config file for this mod yet; start the game once.
+151|This mod installs into larp only. You chose another port.
+152|This mod's GitHub repository or release has been removed (the author may have deleted or moved it). It can't be downloaded now; Rampa will see it again once it is republished (GitHub 404).
+153|This game leans on the CPU and RAM; graphics settings alone aren't enough. One-click optimize raises the power mode, sets shader memory and picks the preset that fits your PC. On a laptop, plug in and connect the monitor to the graphics card's output (usually HDMI).
+154|This package ships it itself: Rampa does not update, remove or disable it. It updates with the package.
+155|There is no save in this package to export.
+156|There is no save in this package to back up.
+157|This package's save will be replaced (backed up first). Click again to confirm.
+158|This package's save will be replaced (backed up first, your settings stay). Click again to confirm.
+159|Save in this package: {}
+160|This port runs comfortably with 32 GB; with 16 GB expect occasional 1-2 s freezes. Close browsers and Discord before playing and use the Potato or Performance preset.
+161|No releases found for this port.
+162|This line isn't in your truekeys.ini (edited by hand or an old version). Reinstalling TrueKeys on the Mods page brings it back.
+163|This page is for larp only
+164|This tab has mods with nudity.
+165|This release file has no SHA-256 digest; not downloading a file that can't be verified.
+166|This version rebuilds the shaders once: the first start takes long (10-30 min depending on the CPU). Let it finish once without closing the game; later starts are fast.
+167|This release's file is no longer on GitHub (the author may have replaced it). The release info was refreshed; press Install again.
+168|That key can't be used, pick another (F8 and F11 are TrueKeys' own keys).
+169|That key can't be used, pick another.
+170|This key is in the game's own list: change it with the game closed.
+171|No releases found for this type.
+172|Rampa didn't install this patch; remove it by hand.
+173|That is already the current package's save.
+174|This zip does not contain a valid Gimzzy / larp package (no bin\\larp.exe).
+175|There is no larp save in that zip.
+176|Build
+177|Found: {}
+178|Ports now download to this folder. Installed ports stay where they are.
+179|Take this
+180|Take this ›
+181|Install this ›
+182|Pick this
+183|Play with this
+184|Play as is
+185|OTHER PACKAGES ON YOUR PC
+186|Beast
+187|Live log
+188|D3D12Core.dll missing
+189|EXPERIMENTAL
+190|Switch to DLSS 3x
+191|Could not prepare the DLSS 5 remover: {e}
+192|Could not remove DLSS 5 (the game or another program may be holding a file open). Close the game and press Remove again; the mod is still installed. Detail: {detay}
+193|DLSS 5 was removed but OptiScaler is still in the bin folder and the game keeps loading it (if the Insert panel opens, this is why). To remove it, press Remove on the OptiScaler card in Mods.
+194|DLSS 5 installation failed: {detay}
+195|DLSS/FSR missing · check package
+196|Could not run DLSS5oneclick: {e}
+197|DelusionFix installs its own larp.exe; it would replace larp-dilih's larp.exe and drop dilih's fixes and shader preparation. It won't install on larp-dilih.
+198|Disabled DelusionFix copy missing; remove and reinstall.
+199|DelusionFix is for the official larp package only; it will not overwrite Gimzzy or custom ports.
+200|Experimental community mod. Remove it here if anything goes wrong.
+201|Experimental: if visuals break or the game crashes, remove it here to restore defaults.
+202|You must be over 18 to continue. Your choice is remembered on this PC; this tab never shows in \"All\".
+203|Changes go straight into larp's settings.ini; a backup is made on the first change.
+204|Change
+205|Could not change it (game may be running): {e}
+206|Note
+207|Note: \"{}\" and \"{}\" share a key.
+208|Language
+209|Language, looks and what Rampa does in the background. Changes are saved right away.
+210|Direct3D 12 failed to start. Check VODKA runtimes on the System page, set vodka.exe to High performance (NVIDIA) in Windows Graphics Settings, and close RivaTuner/MSI Afterburner.
+211|Your Discord profile shows \"Playing larp\".
+212|Show on Discord
+213|Discuss on Discord
+214|Could not write to disk: {e}
+215|Low disk space
+216|The disk is full. Free at least 15 GB on the game's drive for the shader cache and saves.
+217|Loading from disk
+218|Texture detail: {}.
+219|Lower texture detail
+220|Texture streaming memory (MB); it only lowers it. Lower it if your VRAM fills up.
+221|Hardware
+222|Freezes
+223|No freezes, clean session.
+224|No freezes. Draws per frame are high: the CPU is at its limit, close background apps.
+225|Could not create the file: {e}
+226|Could not read the file: {e}
+227|Could not move the file: {e}
+228|Could not write file (the game may be running): {e}
+229|Could not write the file: {e}
+230|Open file
+231|Verified, unpacking…
+232|Verified, installing…
+233|DualSense support, DLSS and memory fixes, up to 6x frame generation with eziogg.
+234|Stopping…
+235|Status
+236|World
+237|World fps
+238|No open-world freezes; {} came from shader prep, fades as you play.
+239|Fix
+240|Fixed: all mismatched settings now work together.
+241|You can play without fixing them; the first hour may stutter a bit.
+242|Export (zip)
+243|OLD INSTALLS & CLEANUP
+244|PICK EXE
+245|Add
+246|Graphics card
+247|Graphics memory filled up ({:.0}%)
+248|The graphics card's memory was full ({}% of the budget). Lower the stream budget in Graphics, or pick Series S and lower textures.
+249|The graphics driver stopped responding (GPU timeout / VRAM). Update your driver; on 8 GB GPUs pick Series S or lower textures.
+250|Your GPU isn't NVIDIA RTX ({}). This mod is for RTX 20 and 30.
+251|Your GPU isn't NVIDIA RTX ({}). This mod is for RTX 20-40 only; use FSR frame generation.
+252|Your graphics card or driver doesn't support Shader Model 6.6. Update your driver; very old cards can't run this port.
+253|Install missing
+254|Pick the exe of another port you have. Rampa only launches it; set it up in that port's own menu.
+255|Yes, take it
+256|Yes, take it · click again
+257|Yes, install · click again
+258|The most fps allowed. Leave at 60; 40 or 30 if your laptop runs hot.
+259|The most fps allowed. The game holds 30 by itself and VODKA's launcher leaves it. Pick 60 for smooth play; 40 if your laptop runs hot.
+260|The most stable: the game's own settings, Rampa leaves them alone.
+261|If the newest version runs badly for you, go back to an earlier one. It downloads to its own folder; your settings, saves, mods and Turkish patch move over. Rampa won't auto-update an older version.
+262|The most common questions. Rampa checked your PC and settings for each one; green means it found no problem.
+263|Old ({} · {})
+264|Old low view-distance values written by an earlier Rampa were set back to the game's own.
+265|Eski VODKA sürümü
+266|{} left in an old larp folder moved to this package. The old one is untouched.
+267|Older larp version
+268|Older larp version…
+269|Carried over from the old larp: {}. The old one is untouched.
+270|Eski larp-dilih sürümü
+271|Scanning old packages and measuring folder sizes…
+272|Eski sürümler…
+273|Clean old
+274|Could not enable (game may be running): {e}
+275|Could not enable: {e}
+276|Yes, Turkish text came through
+277|Yes, delete
+278|Exe
+279|~{1:.0} on screen with {0:.0}x FG
+280|My fps is low
+281|FSR missing · check package
+282|Mouse sensitivity
+283|Mouse camera 1:1
+284|The mouse turns the camera directly. Off, it acts like an analog stick.
+285|Flips the mouse wheel direction.
+286|The mouse is too fast / slow or inverted
+287|Mouse: stick-like
+288|Push the mouse forward to look down (like a plane).
+289|Invert mouse
+290|GPU scheduling (HAGS)
+291|Couldn't turn off Game Bar background recording
+292|Game Bar background recording off (frees GPU time)
+293|Game Bar background recording turned off.
+294|The throttle follows the pressure meter: if the car crawls, tap {} and move the mouse up. Q opens the radio menu.
+295|A required DLL is missing (0xC0000135: D3D12Core.dll, Visual C++ or DLSS/FSR). Repair it from the System page checks.
+296|Restore
+297|Invalid repository address.
+298|Could not create temp folder: {e}
+299|Select the Gimzzy .zip file
+300|Pick Gimzzy .zip
+301|Gimzzy doesn't support AMD
+302|Gimzzy V4 AMD (experimental)
+303|On Gimzzy V4, the F10 menu does not fit below 900p and won't render. Pick 1600×900 or 1920×1080 (+ DLSS/FSR Performance) to see F10.
+304|Gimzzy reads the keyboard like a pad, so in a vehicle the mouse buttons drive instead of W/S: left click gas, right click brake and reverse, A/D steer, Space handbrake, F get in/out. For W gas and S brake switch to official larp: Change package → larp (one click; your settings, saves, mods and Turkish patch move to the new package), then press \"Turn on\" here.
+305|Gimzzy installed: {}
+306|Checking Gimzzy release…
+307|Unpacking Gimzzy zip…
+308|Downloading Gimzzy {} · {:.0}%
+309|Gimzzy {} has no ready build uploaded yet (source only). Choose the Gimzzy zip you have.
+310|On Gimzzy: F10 → enable MFG unlocker, then pick 2x-6x under Frame generation.
+311|No W/S driving on Gimzzy: in a vehicle left click is gas, right click brake and reverse. For W/S switch to official larp (see Help).
+312|No downloadable Gimzzy build. Choose the Gimzzy zip you have.
+313|Gimzzy'nin larp paketi: F10 menüsü, hava durumu düzeltmesi, kendi ses ve bellek düzeltmeleri. Rampa resmi sunucusundan indirip kurar, yeni sürümü kendisi getirir.
+314|Gimzzy: drive with the mouse
+315|GitHub answered {k}.
+316|GitHub is getting too many requests right now; try again shortly.
+317|Open on GitHub ↗
+318|Redacted diagnostics summary copied to clipboard (username and paths masked).
+319|Copy redacted summary
+320|Graphics
+321|There may be a graphics setting mismatch: {} I left it as is; Graphics → Fix if you want.
+322|Graphics preset
+323|Go to Graphics
+324|Graphics: Classic (the game's own settings, the most stable)
+325|UPDATE
+326|UPDATE · {}
+327|Missions {}
+328|Which button icons show on screen (Keyboard, Xbox, PlayStation).
+329|larp picks the button pictures in missions. Rampa shows keyboard keys to keyboard players; you can also choose Xbox or PlayStation on the Controls page. Changes show after restarting the game.
+330|The picture is blurry
+331|Look
+332|Show
+333|Sunset
+334|The sunset scene, or plain grey like larp-dilih.
+335|Update
+336|Updates and upkeep
+337|The update's signature didn't match; not installed, for safety.
+338|Power mode
+339|Power mode is low
+340|Power mode raised (Best performance)
+341|Power mode raised (Best performance).
+342|Power mode is already high
+343|Power mode: opened Windows settings, pick \"Best performance\"
+344|Strong
+345|BUG ZIP
+346|READY
+347|PREPARING
+348|PREPARING…
+349|use the HDMI port
+350|About
+351|Which port are you playing with?
+352|Animated background
+353|Couldn't make the bug report: {e}
+354|Error report
+355|Error: {e}
+356|No: the game version doesn't match the patch
+357|Ready
+358|If you want a preset, {} fits, because:
+359|Fetching the ready-made saves…
+360|The ready-made save list came back empty.
+361|Ready-made save loaded: {}. Your previous save was backed up (restore it from Saves); your sound and control settings stayed as they were.
+362|Ready-made saves
+363|Ready. You can press Play.
+364|Ready: {}. Opened the folder.
+365|Preparing…
+366|Groundwork
+367|The target folder is invalid.
+368|HelixSR FG removed.
+369|HelixSR FG removed; frame generation set back to what your card supports.
+370|HelixSR FG is installed (uses the same dxgi.dll slot). Remove HelixSR FG first.
+371|HelixSR FG is installed (uses the same dxgi.dll slot). Remove HelixSR FG first.
+372|HelixSR FG is installed: it cannot run alongside XeSS MFG Unlocker. Remove HelixSR FG first.
+373|HelixSR FG is installed: the two don't work together. Remove HelixSR FG first.
+374|HelixSR FG {} installed and frame generation set to DLSS 3x. Start the game; try 2x to 4x in F10 → Frame generation.
+375|HelixSR FG {} installed. Press \"Switch to DLSS 3x\", then start the game.
+376|HelixSR is untested on Gimzzy; install it with the official larp package.
+377|Downloading HelixSR (about 300 MB) from its official GitHub release; Rampa takes only the frame generation part.
+378|No zip in the HelixSR release.
+379|HelixSR was only tested on official larp; use MFG Unlocker on the left for Gimzzy.
+380|{} is missing from the HelixSR zip; this release isn't what Rampa expects.
+381|Not known yet: start the game once
+382|No mods installed yet.
+383|No log yet. Start the game from Rampa and it streams here live.
+384|No session yet. Play once and your fps, freezes and CPU load show up here.
+385|No measurement yet
+386|No measurements yet. Play once: Rampa measures FPS in the open world and shows each game's average and worst moments here.
+387|No measurements yet. Every session where you press Play in Rampa and spend at least a minute in the open world becomes a row here: which build, which preset, average fps, how many freezes. Menus and interiors don't count, only the open world: that's how you compare builds.
+388|All set
+389|Every launcher keeps saves in its own folder. Bring your save from another larp, another launcher or a zip into this package here; export your own save as a zip to move it to another PC. This package's save is backed up first; Rampa also backs up on every Play.
+390|Each profile has its own saves and in-game settings. A new profile copies its graphics settings from Default once, then keeps its own.
+391|Everything is up to date
+392|Story {}%
+393|None needs another mod; install any together.
+394|A speed-focused CNF fork: its own frame generation, audio fixes and HDR10 settings.
+395|Fast-fail exit (0xC0000409). Disable any incompatible DLL or mod on the Mods page and try again.
+396|Quick backup
+397|Downloading Intel XeSS SDK 3.0.2 (~73 MB, SHA-256 verified)…
+398|No SDK zip found in the Intel XeSS release.
+399|Jason's house
+400|REMOVE
+401|OFF
+402|OFF · {}
+403|TURN OFF
+404|CLOSE AND PLAY
+405|INSTALLED
+406|NOT INSTALLED
+407|INSTALLED · {}
+408|Remove
+409|Won't run well.
+410|Removed: the archive is back to the original.
+411|Not removed: press Uninstall in the setup and close it once the original game files are restored.
+412|Your latest save was brought into this package ({}). The older one here was backed up: restore it from Saves.
+413|Your latest save moved to the new package ({}). The older one there was backed up: restore it from Saves.
+414|Pre-flight check
+415|How fast the camera turns. [ and ] change it in game too.
+416|Off
+417|Off · {}
+418|Off is recommended: menus, subtitles and HUD show ğ ş ı İ. On writes g s i I instead (for the big full-screen titles).
+419|When off, the game starts in English; the files stay in place.
+420|When off, nothing moves and the CPU stays idle.
+421|Close
+422|No big apps to close.
+423|Could not disable (game may be running): {e}
+424|Closed: {}
+425|{} draws per frame: the CPU can't keep up. Lowering graphics helps the CPU only a little; what really helps is closing background apps and, on a laptop, plugging in and raising the power mode.
+426|Frame-rate cap
+427|Frame-rate cap: {ad}. Applies the next time you start the game.
+428|Frame Gen
+429|The frame generator is DLSS, but DLSS frame generation only works on RTX 40/50. Switch to FSR.
+430|Frame generation set to DLSS 3x. On Gimzzy, in game: F10 → turn on MFG unlocker, then pick 2x to 6x under Frame generation.
+431|Frame generation set to DLSS 3x. In game, Backspace opens the mod's menu for 2x to 6x.
+432|Frame generation set to DLSS 3x. In game, pick 2x to 4x in F10 → Frame generation.
+433|Frame generation set to DLSS 3x. On RTX 40/50 larp's own unlocker works: in game, F10 → Frame generation for 2x to 6x.
+434|Frame generation is on but the upscaler is off: frame generation can't work like this.
+435|Frame generation pacing was Streamline but Streamline isn't installed (FG would stay off): switched to larp's own.
+436|Frame generation and performance (NVIDIA RTX)
+437|Frame generation only works with an upscaler (DLSS or FSR) on. DLSS frame generation only works on RTX 40/50; on RTX 30 and older and on AMD pick FSR. Rampa sets these together in presets and fixes mismatches itself before starting the game.
+438|Frame generation is {} but FSR/DLSS does at most 2x on this card: switched the generator to MVFG.
+439|I turned on frame generation but it doesn't work
+440|Graphics memory
+441|Low graphics memory: stream budget set to {}
+442|Your GPU is RTX 40/50 ({}): larp already has native DLSS frame generation.
+443|Your GPU is RTX 50 ({}): 3x and 4x are already unlocked. Just pick them in Graphics.
+444|When the card's memory is full, textures reload and the game stutters. Lowering texture detail one level helps most.
+445|Your card has {:.0} GB: Series {} is recommended.
+446|Fits your GPU
+447|Saved. Pressing PLAY starts this exe.
+448|Saved: \"{}\" is now {}.
+449|Saved: \"{}\" is now {}. It applies in game within a second.
+450|Where should I save the save?
+451|Choose the folder with the save (another larp or launcher folder, data or saves)
+452|Source and target are nested: can't copy.
+453|Source: AmericasLauncher community saves · every download is checked against GitHub's digest
+454|Save imported ({}). Your previous save was backed up: you can restore it from Saves.
+455|Save exported ({}): {}. On another PC, Saves → \"From zip…\" brings it back.
+456|Could not copy the save: {e}
+457|The save copy came out incomplete; nothing was changed.
+458|Could not read the save: {e}
+459|Could not back up the saves: {e}
+460|Save backup created.
+461|The save backup came out incomplete and was dropped.
+462|Could not put the save in place: {e}
+463|Choose the save zip (one Rampa exported, or any zip with a save folder)
+464|Saves
+465|Kayıtları aç
+466|How many FPS will you get?
+467|Your saves
+468|Make it yours.
+469|Kerosene (ViceHook) and its plugins
+470|Who's playing?
+471|Classic
+472|Classic selected: all graphics and launch settings reset to the package's out-of-the-box defaults. Your old settings are in settings.ini.klasik-oncesi.
+473|Classic or your own settings. Pick a preset for an estimate (fits your hardware: {}).
+474|Classic · most stable (about {:.0}–{:.0} fps)
+475|Classic · your measurement ({} sessions)
+476|Folder
+477|Could not create folder: {e}
+478|Could not read folder: {e}
+479|Could not create folder: {e}
+480|Choose folder…
+481|Could not write to the folder ({}): {e}
+482|Choose folder
+483|Show its folder
+484|Keyboard
+485|Keyboard + mouse
+486|Keyboard + mouse and controller
+487|Keyboard driving
+488|Keyboard driving is on: W gas, S brake and reverse in vehicles.
+489|Keyboard keys
+490|Show keyboard keys
+491|Keyboard/mouse layout ready (sensitivity 3, 1:1 mouse, Right stick I/J/K/L)
+492|How do I drive with the keyboard?
+493|Copy code
+494|Controller
+495|Console
+496|Console profile
+497|Checking
+498|Copy
+499|Clean up unused larp packages.
+500|Install
+501|Installer ready! Downloading the DLSS 5 model (~200 MB) and OptiScaler (may take 1–3 min, keep Rampa open)…
+502|The setup closed but Spotify Radio is not on {} yet. Press Install again, then Update in the setup and wait for it to finish.
+503|Installed and verified with SHA-256. Start the game; whether it worked shows up here.
+504|Installed: {} regions patched, originals backed up.
+505|Installed: {} garment entries changed, original backed up.
+506|Installed
+507|Installed ({})
+508|Not installed
+509|Not installed · {}
+510|Not installed: install in one click.
+511|Installs new versions of your mods in the background.
+512|Installed version
+513|Installed and up to date.
+514|Installed · {}
+515|Kurulum
+516|Could not open the setup wizard: {e}
+517|Nothing was installed. Press Install again; in the setup press Install and wait for \"Installed\". If the setup says \"EPERM: operation not permitted\", Windows is blocking writes to the game folder: move the game out of Desktop/Documents/OneDrive (e.g. C:\\Games) or allow SpotifyRadioSetup under Windows Security > Ransomware protection. For any other error, post the setup's message on Discord.
+518|Open setup
+519|Installing sets frame generation to DLSS 3x (and upscaler to DLSS).
+520|Sets frame generation to DLSS 3x. Cannot be installed alongside MFG Unlocker or Menyoo DX12.
+521|A FRIENDLY LAUNCHER FOR LARP
+522|Laptop on battery
+523|Laptop on battery: plug in, fps rises a lot
+524|Couldn't get the list: {}
+525|Couldn't read the list: {e}
+526|Logs folder
+527|Could not write the log: {e}
+528|Search the log (e.g. error, pipeline, OptiScaler)
+529|Logs
+530|Open logs
+531|MFG Unlocker removed.
+532|MFG Unlocker removed; frame generation set back to what your card supports.
+533|MFG Unlocker is installed. Remove it on the left before installing HelixSR.
+534|MFG Unlocker is installed: the two don't work together. Remove MFG Unlocker first.
+535|No zip in the MFG Unlocker release.
+536|MFG Unlocker {} installed. Now press \"Switch to DLSS 3x\", then start the game.
+537|MFGUnlocker.dll isn't a Windows DLL.
+538|Could not write MFGUnlocker.dll (game may be running): {e}
+539|MODS HUB
+540|moved Menyoo DX12 to the mods folder: it now runs alongside eziogg / OptiScaler
+541|moved Menyoo DX12 to version.dll: the dxgi slot is free for OptiScaler / eziogg / DLSS 5
+542|Menu
+543|Could not move the current save aside (the game may be running): {e}
+544|Opened Microsoft Visual C++ x64 download; refresh after installing.
+545|Mod
+546|Mod does not appear to be installed.
+547|Loading the mod list…
+548|The mod package is broken: {e}
+549|Could not read the mod package: {e}
+550|No {} in the mod package.
+551|Mods
+552|They carry a NEW badge on the Mods page.
+553|Open the Mods page
+554|Update mods automatically
+555|Modded starter · everything maxed
+556|Monitor on Intel graphics
+557|Monitor on the GPU
+558|Downloading NVIDIA Streamline (about 270 MB, only once) from NVIDIA's official release; Rampa takes 5 files from it.
+559|On NVIDIA cards, if shader memory isn't 1024 MB the game stutters and crashes; Rampa sets it with one button (Windows asks once). If crashes continue, the Report page shows why the game last closed and lets you make a bug report.
+560|NVIDIA larp package
+561|NVIDIA shader memory set to 1024 MB (fewer stutters and crashes)
+562|NVIDIA shader memory isn't set
+563|NVIDIA shader memory is already 1024 MB
+564|Opened the NVIDIA driver download page.
+565|NVIDIA driver
+566|NVIDIA build installed · AMD GPUs need larp-amd
+567|NVIDIA · pick .zip
+568|Unlocks NVIDIA 3x and 4x frame generation on RTX 20, 30 and 40 for smoother motion on the same card.
+569|Switch to NVIDIA
+570|How do you play?
+571|Why did it stutter?
+572|Show why
+573|Almost ready
+574|Checking what changed
+575|Normal or winter (it snows).
+576|Note (e.g. Mission)
+577|PLAY
+578|GAMEPLAY
+579|GAME RUNNING
+580|BEFORE THE GAME STARTS · PREPARING SHADERS
+581|Repair
+582|OptiScaler moved from bin\\winmm.dll to bin\\dxgi.dll (it keeps working); the Turkish patch went in as winmm.dll.
+583|Could not move OptiScaler from bin\\winmm.dll to dxgi.dll (is the game running?): {e}
+584|OptiScaler was installed here by hand ({}): Rampa leaves it alone and it works as is. To let Rampa install it, delete that file first.
+585|OptiScaler is installed twice: bin\\winmm.dll and bin\\dxgi.dll. Delete bin\\winmm.dll (dxgi.dll is enough), then install the patch.
+586|OptiScaler is installed: with OptiScaler present, XeSS MFG Unlocker's XeMFG standalone does not run and its own menu does not open (frame generation moves to OptiScaler's Insert menu). For XeMFG, turn OptiScaler off or remove it on the Mods page.
+587|OptiScaler.dll isn't a Windows DLL.
+588|Optimization result
+589|Could not restore original DLL: {e}
+590|Could not restore original DLL (game may be running): {e}
+591|Original amd_fidelityfx_loader_xbox_original.dll not found.
+592|Could not restore original larp.exe: {e}
+593|Could not restore original larp.exe (game may be running): {e}
+594|Could not back up original larp.exe: {e}
+595|Original larp.exe backup not found.
+596|Mid
+597|You averaged {:.0} fps. The recommended preset will be smoother.
+598|Auto update: On
+599|Auto update: Off
+600|Automatic
+601|Automatic (1920×1080 · Series S)
+602|Automatic (3840×2160 · Series X)
+603|Automatic larp updates turned on.
+604|Automatic larp updates turned off. Update anytime from System → Update.
+605|Automatic mod updates turned on.
+606|Automatic mod updates turned off. You can update mods by hand anytime.
+607|Automatic · {}
+608|Session saved: {} min, {:.0} fps on average, {} freezes. Details on the Report page.
+609|after session
+610|Sessions
+611|Play
+612|before Play
+613|Press Play and we'll pick what's missing together. Rampa carries no game files; it uses yours.
+614|Playable
+615|Playable.
+616|Gameplay & Menus
+617|Game
+618|The game crashed in the AMD driver. Update your driver; RX 9000 cards have a known bug, fixed in VODKA 0.4.7 and later.
+619|The game crashed inside Direct3D 12. Update your graphics driver; if it keeps happening, repair the package on the System page.
+620|The game crashed in the Intel graphics driver. Update your driver; on a laptop make sure the game runs on the dedicated GPU.
+621|Couldn't turn on Game Mode.
+622|The game crashed in the NVIDIA driver. Update your driver (or roll back one version) and set NVIDIA shader memory on the System page.
+623|The game crashed in RivaTuner's (RTSS / MSI Afterburner) overlay; it clashes with frame generation (OptiScaler, XeSS FG, DLSS FG). Fully close RivaTuner and MSI Afterburner (including the system tray) and try again.
+624|The game isn't in Turkish
+625|Game running
+626|The game is running. Preparing shaders: {} left. A slow first start is normal; later starts are faster.
+627|The game is running. Have fun! When it closes, this session's report shows here and on the Report page.
+628|The game is running: keys are written after it closes. F10 → Controls works in game too.
+629|Not touching the archive while the game runs. Close it and press again.
+630|Close the game before applying a settings code.
+631|Can't change while the game runs. The in-game F10 menu works too.
+632|Not while the game runs. Press again after closing it.
+633|Not changing while the game is running. Close it and try again.
+634|Not while the game runs: it would overwrite the file. Try again after closing it.
+635|Not removing while the game is running. Close it and press again.
+636|Can't remove while the game runs (winmm.dll is in use).
+637|Can't install while the game runs (winmm.dll is in use). Close it and press again.
+638|Can't install or remove while the game runs.
+639|You can't switch profiles while the game is open. Close the game first.
+640|Not while the game runs (F10 would overwrite it). Press again after closing it.
+641|Not while the game runs. Press again after closing it.
+642|Not while the game runs. Pick again after closing it.
+643|Close the game before taking a manual backup.
+644|Cannot import cache while the game is running.
+645|The cache can't be cleared while the game runs.
+646|The game can't start: the Microsoft Visual C++ runtime is missing ({}). Press Download on the \"Visual C++ Runtime\" row on the System page, install it, then Play.
+647|Preparing shaders before the game starts. The game opens by itself when this is done.
+648|The game won't start or crashes
+649|Minimize when the game starts
+650|Rampa goes to the taskbar when the game starts.
+651|The game closed unexpectedly (code {}). Try again; if it repeats, make a bug report on the Report page.
+652|The game crashed in a script mod ({}). Turn off the last mod you installed (Kerosene, VISE, plugins) in Mods and try again.
+653|The game is running on this port: it installs by itself when you close it.
+654|The folder with the game files (game_scarlett_master.exe). Rampa never touches them; it only tells larp where they are.
+655|The game file wasn't found. Press Play and point to the game folder again.
+656|Game files missing
+657|Contains no game files · larp comes from its official GitHub release
+658|The game crashed inside dxgi.dll. That file belongs to a mod (OptiScaler, eziogg, DLSS 5 or Menyoo): turn it off in Mods and try again.
+659|Hit an internal breakpoint (0x80000003). Usually missing DLSS/FSR DLLs, outdated GPU driver, or 8 GB VRAM overflow; try Series S at 1080p or lower.
+660|Runs on every core while the game is closed; the next Play continues where this stopped.
+661|With the game closed, on every core. The game starts by itself when this is done.
+662|Game folder
+663|The game folder isn't set.
+664|Game folder is not set: pick the game_scarlett_master.exe folder on the Play page.
+665|appdata0.rpf is missing from the game folder: the game files were copied incompletely. Copy the whole game again, then press Play.
+666|There's no game_scarlett_master.exe in the game folder.
+667|packs.rpf not found in the game folder.
+668|packs.rpf not found in the game folder: pick the game folder on the Play page.
+669|Show the game folder
+670|Choose the game folder
+671|Controller
+672|Controller selected: controller buttons are the game's own and can't be changed here.
+673|The game didn't start a new frame for seconds. Usually it's waiting on something (disk loading, shaders). If it keeps happening, make a bug report on the Report page and send it to larp.
+674|RAM ran out while playing ({} left)
+675|The game stutters and freezes now and then
+676|Part of the game data couldn't be unpacked (DirectStorage, 0x8007000D) and the game closed right after. The game files may be missing or damaged: unpack or download the game folder again. If the files are fine, the port's unpacker may be at fault; try another port (e.g. larp) and send a bug report from the Report page.
+677|The game crashed inside winmm.dll (MFG Unlocker or the Turkish patch). Turn off frame generation or the last mod you installed and try again.
+678|When the game draws a place for the first time, larp prepares its shaders and it freezes for 1-2 s. Each prepared shader is kept (cache: {}), so the same place won't freeze again. Normal for the first few hours. Don't delete the cache folder.
+679|Restarting the game…
+680|The game is already running.
+681|The game hung {} times
+682|Bundle logs into a zip or copy a redacted summary (username & paths masked) to your clipboard for Discord.
+683|The game crashed in an upscaling / frame generation file ({}). Turn off frame generation or pick another upscaler in Graphics.
+684|Hooked into the game, waiting for text
+685|Player: {}
+686|Press Backspace in game to pick 2x-6x. Keep frame generation on DLSS in F10.
+687|In game, try 2x to 4x in F10 → Frame generation. 3x is the best balance.
+688|In game, pick 2x-6x in F10 → Frame generation.
+689|Buttons shown in game
+690|The game will show keyboard keys (after restarting it).
+691|Controller prompts in game
+692|The game shows controller buttons, I want keys
+693|Worked in game
+694|Free up RAM before playing?
+695|No big apps competing with the game.
+696|Play it\nin Turkish.
+697|Play the game in Turkish
+698|Applies the next time you start the game.
+699|This program is holding the game's DLL: {liste}. Close it and press Install again.
+700|Reversible patch in the game archive.
+701|Game's own · 30 fps
+702|Translating the game's shaders
+703|BUNDLED
+704|Change package
+705|No logs to pack: start the game once.
+706|Looking for packages…
+707|Could not allocate clipboard memory.
+708|Could not lock clipboard memory.
+709|Could not read clipboard.
+710|Clipboard is busy right now, try again.
+711|Clipboard has no valid RAMPA1:... settings code.
+712|Clipboard has no text.
+713|Could not copy to clipboard.
+714|Potato
+715|Shared code applied ({} settings updated).
+716|Performance
+717|Opening Performance Options (allow UAC): Advanced → Virtual Memory → System managed size.
+718|Making pipelines
+719|Port
+720|Could not start the port: {e}
+721|Starting the port.
+722|Switch port
+723|Change port: larp, Gimzzy, larp-dilih…
+724|Port status
+725|Port indirme klasörü
+726|{} is missing from the port folder: the package was only partly extracted or your antivirus removed it. Extract the whole zip again or press Repair on the System page.
+727|Pick a port
+728|Fetching port status from PortWatch VI…
+729|Couldn't reach PortWatch VI: {}
+730|PortWatch score
+731|Compare ports
+732|Choose the folder for port downloads
+733|Portu kendiliğinden güncelle
+734|Choose the port's exe
+735|Profile
+736|Type a name for the profile.
+737|Profile: {}. Saves and in-game settings are this profile's.
+738|Apps close normally: browser tabs come back next time you open them.
+739|Not much RAM for this game ({:.0} GB)
+740|When RAM fills up Windows moves the game to disk, which means freezes of several seconds. The biggest users then: {}.
+741|When RAM fills up Windows moves the game to disk, which means freezes of several seconds. Close background apps before playing.
+742|Closed to free RAM: {}
+743|Close RAM hogs
+744|Multi frame generation for RTX 20/30, AMD and GTX cards (OptiScaler / HelixSR-FG). 3x is smoother than FSR's 2x; 4x may show slight ghosting.
+745|Nothing to download on RTX 40/50: Rampa turns on larp's own unlocker.
+746|built-in DLSS and frame generation (up to 6x) on RTX 40/50, no extra mod needed
+747|RTX 40/50: uses larp's built-in unlocker, no external mod needed.
+748|RTX 40/50: multi frame generation now uses larp's own unlocker; the old mod was removed (F10 → Frame generation for 2x-6x).
+749|Runs well.
+750|Rampa checks your PC, fixes settings that slow the game down and picks graphics that fit your hardware. It touches no game files.
+751|Rampa update ready: press \"Restart\" at the top.
+752|Rampa update installs when the game closes
+753|Updating Rampa, it reopens in a moment…
+754|Downloading Rampa · {:.0}%
+755|Rampa checked itself: {}.
+756|Rampa downloads and verifies the mod and puts it into Gimzzy's mfg folder.
+757|Rampa downloads and verifies the mod and NVIDIA Streamline into larp's folder.
+758|Rampa backup · {}
+759|Applies when Rampa restarts.
+760|Rampa {} is ready
+761|Rampa {} and {} are on the latest version.
+762|Rampa {} is out
+763|Rampa {}. Contains no game files; larp and mods come from their official GitHub releases, and updates are signed.
+764|Rampa · Shaders ready
+765|Rampa · larp launcher
+766|Play once from Rampa; when the game closes I'll explain here what stuttered and why.
+767|Rampa's layout comes ready: the mouse turns the camera directly and the game shows keyboard keys. Change anything here.
+768|Back to Rampa's layout
+769|Can't write to Rampa's folder ({e}). Move Rampa to a folder like Documents or Desktop.
+770|a mod Rampa doesn't recognise
+771|Back to Rampa's default layout.
+772|Rampa's data folder was not found.
+773|How do you want Rampa to look?
+774|Report
+775|Downloads and verifies from official GitHub; installs only the frame generation files into bin.
+776|Installed from official GitHub releases with SHA-256 verification. Game files stay untouched; compatible with Turkish Patch.
+777|Official larp. Full Rampa support: presets, fps estimate, Turkish patch, reports and auto-updates.
+778|Official · AMD Radeon
+779|Official · RTX/GTX
+780|Could not start the runtime downloader: {e}
+781|Runtimes downloaded but D3D12\\D3D12Core.dll is missing.
+782|Download SAS-CNF
+783|SAS-CNF already includes Menyoo DX12 (bin\\dxgi.dll); no need to install it again.
+784|Checking SAS-CNF release…
+785|No zip package in SAS-CNF release.
+786|SAS-CNF bundles Menyoo DX12 (bin\\dxgi.dll). Disable Menyoo in SAS-CNF before installing OptiScaler.
+787|SAS-CNF {tag} ready (includes in-game phone YouTube/TikTok/DuckDuckGo + weather fix).
+788|Downloading SAS-CNF {tag} · {} / {} · {:.0}%
+789|SAS-CNF {tag} installed: {}
+790|SAS-CNF {tag} is already installed and selected.
+791|SELECTED
+792|PREPARING SHADERS
+793|LATEST {}
+794|GET LATEST
+795|GET LATEST · {}
+796|Minimal
+797|Scene
+798|Page file
+799|Page file not changed (administrator approval was not given).
+800|Page file set to system managed. Restart Windows to apply it.
+801|Click a row, press a key (Esc cancels). Mouse: LMB shoot, RMB aim · Right stick (R): I/J/K/L (Alt+mouse in larp).
+802|Click a row, press a key or mouse button (Esc cancels). Locked rows change with the game closed.
+803|Pages
+804|Fastest for you
+805|Series S + {}: {}.
+806|Choose
+807|The chosen port wasn't found: {}
+808|There is no larp save in the chosen place.
+809|The chosen preset is heavy for your PC
+810|Seçili portun (larp, Gimzzy, dilih, VODKA, SAS) yenisini arka planda kurar.
+811|That folder is already your active cache folder.
+812|Importing shader / pipeline cache…
+813|Shader memory not set: Windows permission was not given
+814|Set shader memory
+815|Shader compilation finished, you can jump back in.
+816|Shaders being prepared: {} freezes
+817|Couldn't start preparing shaders: {e}
+818|Stopping the shader preparation; the game starts in a moment.
+819|Preparing shaders had stopped moving (stuck), so Rampa stopped it: the game makes what is missing itself (the first minutes may stutter). The next Play goes on where this stopped.
+820|Preparing shaders was cancelled: the game makes what is missing itself (some stutter). The next Play goes on where this stopped.
+821|Preparing shaders ended with code {}: the game makes what is missing itself (some stutter). logs\\precompile.log says why.
+822|Clear the shader cache?
+823|Shaders are ready.
+824|Preparing shaders
+825|Preparing shaders · Rampa
+826|Shaders are being prepared; the game starts by itself when this is done.
+827|Checking the shaders: with the game closed, on every core. The game starts when this is done.
+828|Delete
+829|Deleted: freed {}.
+830|Could not delete (may be in use): {e}
+831|Could not delete (the game may be running): {e}
+832|Could not delete: {e}
+833|Deleting…
+834|System
+835|System ready.
+836|Checking your system…
+837|Make system managed
+838|Update larp under System → Updates or unpack it into a fresh folder.
+839|Fix in System
+840|Checking your system…
+841|System checked, settings picked for your {} graphics card. Pipelines are ready.
+842|Last 5 sessions
+843|Latest news
+844|Last session
+845|No freezes over 1 s last session. If it still feels choppy, your fps is low: pick a lighter preset in Graphics.
+846|Latest version
+847|Release info hasn't arrived yet; press again in a moment.
+848|Couldn't find the latest release.
+849|Couldn't check the latest version: {e}
+850|Last {} games {} fps · previous {}: {} ({}{})
+851|Later
+852|Having trouble?
+853|Could not turn Spotify Radio back on: {e}
+854|Could not open the Spotify Radio setup: {e}
+855|Spotify Radio setup opened: press Install (Update when updating), then Set up audio to route Spotify to a separate silent output. Close the setup when done.
+856|Spotify Radio setup opened: press Uninstall, then close the setup when it's done.
+857|Spotify Radio works only with larp, larp-dilih, SAS-CNF and Gimzzy (needs bin\\larp.exe).
+858|Spotify Radio wasn't installed by Rampa. Open its own SpotifyRadioSetup-experimental.exe and press Uninstall.
+859|No Windows zip in the Streamline release.
+860|No {} in the Streamline zip.
+861|Synthwave scene, neon, animated background.
+862|Length
+863|While driving the camera swings back behind you.
+864|Getting release info…
+865|Couldn't read the release info: {e}
+866|Couldn't open the releases page: {e}
+867|The release has no signature.
+868|No mod package (vendor) in the release.
+869|The release has no rampa.exe.
+870|No {} in the release.
+871|Drivers
+872|Couldn't get the releases: {}
+873|Getting releases…
+874|SYSTEM
+875|No limit
+876|TURN ON
+877|ONE-CLICK INSTALL
+878|ONE-CLICK OPTIMIZE
+879|CONTROLS
+880|No stutter found
+881|Done
+882|Date
+883|Standalone mods
+884|One-click optimize is for larp only. You chose another port.
+885|One click · DualSense + DLSS/memory fix
+886|One click · Phone YT/TikTok
+887|One click · speed-focused CNF fork
+888|Ready in one click.
+889|Update them all in one click.
+890|Install in one click
+891|One-click install, conflict-free play.
+892|One click to install, play without conflicts. Installed verified from official GitHub releases; game files are never touched.
+893|One-click optimize
+894|Scroll with the wheel. Pink frame: differs from the game's default. Changes save right away.
+895|Invert wheel
+896|Theme: Classic
+897|Theme: Auto
+898|Theme: Winter
+899|Clear
+900|Test mode: the game was not started.
+901|The community's open-source patch: 572,462 lines — menus, missions, subtitles and street talk. It never touches game files and needs no internet. Rampa only downloads the patch's official release and verifies it.
+902|Progressed saves shared by the community: continue from a point in the story or the start of a chapter. The one you pick becomes this package's save; your current save is backed up first and your sound and control settings stay as they are.
+903|With TrueKeys on, this file decides the keyboard and mouse in game (not the larp keys on the left).
+904|TrueKeys installer did not create the expected DLL files.
+905|Could not run TrueKeys installer: {e}
+906|TrueKeys installation failed: {detay}
+907|TrueKeys installation failed: {neden}
+908|Disabled TrueKeys copy missing; remove and reinstall.
+909|TrueKeys keys
+910|Back to TrueKeys defaults
+911|Could not open TrueKeys zip: {e}
+912|TrueKeys zip is broken: {e}
+913|Could not read TrueKeys zip: {e}
+914|Installer (.exe) not found inside the TrueKeys zip.
+915|Back to TrueKeys' default keys.
+916|TrueKeys: the camera swings back behind the vehicle when you leave the mouse. Applies instantly, even in game.
+917|Key bindings
+918|Controls
+919|The Controls page has mouse sensitivity (also [ and ] in game), invert and the 1:1 mouse camera. With 1:1 on the mouse turns the camera directly; off, it behaves like an analog stick.
+920|Go to Controls
+921|TURKISH PATCH
+922|All settings ({})
+923|All mods
+924|All
+925|Update all ({})
+926|Turkish
+927|Turkish letter fallback
+928|Install the patch with one button on the Turkish page. After you start the game once, it shows whether the patch worked. If it says \"game version mismatch\", the patch isn't made for your game version; wait for a new patch release.
+929|Turkish patch
+930|the Turkish patch now shows ğ ş ı İ (if big titles show boxes, turn on \"Türkçe harf güvenliği\" on the Türkçe page)
+931|Turkish patch on
+932|Turkish patch off
+933|The Turkish patch installs into larp. You chose another port.
+934|No Turkish patch
+935|Turkish patch {}
+936|Go to Turkish
+937|APPLYING…
+938|Plane & helicopter
+939|VISE and its plugins
+940|Download VODKA
+941|scripts\\get-runtimes.ps1 is missing in the VODKA folder: extract the whole zip or install runtimes from the VODKA launcher.
+942|VODKA runtimes
+943|VODKA's runtimes didn't finish in 20 minutes ({son}). Check your connection and retry, or use Runtimes → Install in VODKA's launcher.
+944|Could not download the VODKA runtimes: {son}
+945|VODKA runtimes complete: installed {}.
+946|VODKA runtimes are already being installed.
+947|All VODKA runtimes are already installed.
+948|Downloading VODKA runtime: {ad}
+949|Downloading VODKA runtime: {ad} · {}:{:02} (can take a few minutes on a slow connection)
+950|Checking VODKA release…
+951|No vodka-win64.zip in the VODKA release.
+952|VODKA {tag} ready. Rampa starts it like its own launcher does; your settings and saves moved over.
+953|Downloading VODKA {tag} · {} / {} · {:.0}%
+954|VODKA {tag} installed: {}
+955|VODKA {tag} is already installed and selected.
+956|Downloading VODKA's missing runtimes…
+957|Preparing VODKA's runtimes (copying the ones from the previous version)…
+958|VRAM warning: these settings need about {} GB on your {:.0} GB card (over 90%). If it stutters, switch to Series S, lower resolution, or 1 level down textures.
+959|Default
+960|Back to defaults; {} keys in the game's own list can change once the game is closed (press again).
+961|Cancel
+962|Needs ViceHook: install Kerosene first (ViceHook comes with it), then Spotify Radio.
+963|Opened Windows Graphics Settings: turn on Hardware-accelerated GPU scheduling and restart your PC.
+964|Windows Game Mode
+965|Couldn't turn on Windows Game Mode
+966|Windows Game Mode turned on
+967|Windows Game Mode turned on.
+968|Windows Game Mode already on
+969|Windows is blocking writes to this folder: {}. If it is inside Desktop, Documents or OneDrive, Controlled folder access is the cause: move the game and larp somewhere like C:\\Games, or allow Rampa and SpotifyRadioSetup under Windows Security > Ransomware protection.
+970|Windows is asking: press \"Yes\" for shader memory…
+971|Windows did not allow writing to the game folder. If the game is inside Program Files or XboxGames, move it elsewhere (e.g. C:\\Games) or run Rampa as administrator; if your antivirus blocks it, add the folder to its exclusions.
+972|Windows ran out of page file (os error 1455). On the System page, Page file → \"Make system managed\", keep 20 GB free on C:, and restart Windows.
+973|Xbox · PlayStation
+974|While XeSS MFG Unlocker / MFG Unlocker is on, larp does not load bin\\winmm.dll. Reinstalling moves the patch into bin\\mods\\ so both work together.
+975|INSTALL PATCH
+976|INSTALL PATCH · {}
+977|HELP
+978|NEW
+979|UPDATE · {}
+980|Only a \"Rampa is open\" signal; no identity, IP or computer info is sent.
+981|Only with the Sunset look.
+982|Only the open world counts (no menus, interiors or shader preparation). Low fps is measured in sessions from this version on.
+983|Only larp zip files can be deleted.
+984|Patch
+985|The patch was written for VIctory; whether it works under larp is read from the patch's own log, not guessed.
+986|Patch on
+987|Patch removed. The game starts in English.
+988|Patch removed. bin\\winmm.dll belongs to OptiScaler, so I left it alone.
+989|Patch removed. bin\\winmm.dll belongs to another mod, so I left it alone.
+990|Patching, backing up the original…
+991|Remove patch
+992|Side menu, flat grey cards, calm and easy to read.
+993|What it does: raises the power mode, sets NVIDIA shader memory, turns off Game Bar background recording and turns on Game Mode, picks the preset that fits your hardware, fixes clashing graphics settings, and lowers the stream budget if VRAM is low.
+994|Paste
+995|Could not write (the game may be running): {e}
+996|Could not write: {er}
+997|Could not write: {e}
+998|No backup found.
+999|Backup folder
+1000|The backup isn't the original; left it alone.
+1001|New larp {} is out, installing it…
+1002|New mods added
+1003|New profile name (e.g. Alex)
+1004|New version available.
+1005|Could not write the new version: {e}
+1006|New version · {}
+1007|Restart
+1008|Restart · Rampa {}
+1009|Installs when you restart.
+1010|Location
+1011|Adult content
+1012|Green frame: recommended. Details in Graphics.
+1013|Climb: build speed with {}, raise the nose with {}. Descend: lower the nose with {}, ease off with {}.
+1014|Raise
+1015|On foot
+1016|Winter
+1017|Already installed.
+1018|Weak
+1019|Could not open the zip: {e}
+1020|The zip is broken: {e}
+1021|The zip came out incomplete; try again.
+1022|Could not read the zip: {e}
+1023|Could not write the zip: {e}
+1024|Could not put the zip in place: {e}
+1025|The zip is too big; it isn't a save zip.
+1026|No empty folder to unpack into.
+1027|The zip has no folder.
+1028|No MFGUnlocker.dll in the zip.
+1029|No winmm.dll in the zip; not the expected patch package.
+1030|The zip has too many files; it isn't a save zip.
+1031|From zip…
+1032|It will struggle.
+1033|before an import
+1034|preset too heavy
+1035|preset fits
+1036|settings
+1037|settings match
+1038|set
+1039|not set
+1040|low: Potato, textures are lowered
+1041|low: up to Performance, occasional freezes
+1042|low: frequent freezes, lightest preset
+1043|on
+1044|avg {:.0} fps in the open world ({} sessions)
+1045|on · costs GPU time
+1046|running · swaps controller buttons
+1047|running · causes crashes/stutter in larp
+1048|checking…
+1049|checking…
+1050|other port
+1051|starting: the count stays at zero for the first minute or two, that's normal
+1052|Another dxgi.dll is in bin ({}). Remove it first.
+1053|There's another mod's winmm.dll in the bin folder. Rampa won't install over it; remove that mod, then install the patch.
+1054|There's an OptiScaler folder in bin Rampa didn't add; leaving it alone.
+1055|Another mod's dxgi.dll is in bin (e.g. Menyoo DX12). Remove it first.
+1056|bin\\larp.exe not found.
+1057|bin\\winmm.dll is OptiScaler and bin\\dxgi.dll is another mod (Menyoo / ReShade / HelixSR). The Turkish patch needs the winmm.dll name and there's no free name to move OptiScaler to: remove the dxgi.dll mod or OptiScaler, then install the patch.
+1058|bin\\winmm.dll belongs to OptiScaler now; the Turkish patch uses the same name. When you press install, Rampa moves OptiScaler to bin\\dxgi.dll (OptiScaler from the Mods page runs under that name too), then installs the patch.
+1059|under a minute left
+1060|press a key…
+1061|finishing
+1062|plenty: any preset, Ultra included
+1063|boş
+1064|not found
+1065|found · files complete
+1066|beast: Quality, Ultra works too
+1067|beast: zero CPU bottleneck
+1068|derlenmiş shader'lar
+1069|unsupported
+1070|dilih's fixes and its own launcher settings
+1071|On dilih, {} makes black squares on the ground (dilih #180). Fix: sets them to Low, keeps the sun at Medium.
+1072|freezes > 1 s
+1073|fixed the dxgi.dll slot (a disabled mod's file was still in place)
+1074|low fps (worst 5% of moments)
+1075|low fps not measured yet
+1076|missing: {} (the game won't start)
+1077|manual
+1078|installed by hand
+1079|a hand-installed Menyoo
+1080|a hand-installed OptiScaler
+1081|custom and small · up to {} GB, needs {} GB (error 1455 / 0xC0000409 crashes)
+1082|custom · up to {} GB
+1083|translating the heaviest last shaders: can take a few minutes the first time, pipelines next
+1084|most stable
+1085|worst 5%: {}
+1086|newest
+1087|launch by exe
+1088|The eziogg bundle already includes OptiScaler (Insert in game); no need to install it separately.
+1089|up to 6x frame generation with the eziogg bundle (RTX 20/30)
+1090|Could not write game-dir.txt: {e}
+1091|Could not delete gta6-tr-yama.dll (is the game running?): {e}
+1092|up to date
+1093|güncel · son sürüm
+1094|sun shadows on Low
+1095|strong: Balanced or Quality
+1096|strong: smooth even in busy scenes
+1097|sensitivity {:.2}
+1098|ready
+1099|hazır · {}
+1100|no saves yet
+1101|calculating…
+1102|first launch takes ~20–30 min · later runs are fast
+1103|ilk açılışta derlenir (~10 dk)
+1104|downloaded, signature OK
+1105|downloaded, installs at once
+1106|optional, e.g. -windowed
+1107|good: full textures up to Quality
+1108|good: Performance or Balanced
+1109|good: this game leans on the CPU, yours keeps up
+1110|working out the time left
+1111|off
+1112|off · needed for DLSS FG
+1113|off · background jobs interrupt
+1114|off · the game crashes with error 1455
+1115|frame generation off
+1116|fits your GPU
+1117|saves
+1118|with its own frame generation and HDR10 settings
+1119|close it yourself
+1120|keyboard driving on
+1121|keyboard driving off
+1122|installed
+1123|not installed
+1124|installed, not tried yet
+1125|lamp shadows
+1126|larp
+1127|Starting larp as Xbox Series {}. The first start spends a while preparing shaders.
+1128|larp closed with an error. Use 'Make a bug report' on the Report page to share logs.
+1129|No larp found: press Play to install it or show its folder.
+1130|On first start larp prepares the game's shaders for your card and saves them to its cache (now {}). Once prepared, later starts are faster. Don't delete the cache; only if your disk is full or it keeps crashing after a larp update, clear it with \"Clear cache\" on the Play page.
+1131|Downloading larp · {:.0}%
+1132|larp folder
+1133|larp folder not found.
+1134|Show the larp folder
+1135|Choose the larp folder
+1136|larp package
+1137|Looking for larp packages…
+1138|larp not chosen
+1139|Getting larp releases…
+1140|Found larp and the game, and re-ran the system check. Start now if you like.
+1141|no larp
+1142|If you don't have larp, Rampa downloads it from its official GitHub page and installs it (about 130 MB). If you already have it, show its folder; picking a parent folder works too.
+1143|larp {s} installed and selected. Rampa won't auto-update it; switch to the newest under System → Updates.
+1144|larp {} installed
+1145|larp {} installed. Your settings, cache and Turkish patch are kept.
+1146|larp {} installs when the game closes
+1147|larp pinned to {}
+1148|In larp keyboard driving is its own setting: since v1.2.4 it starts on in the Classic PC layout, and off in older versions and in Modern PC. With it on: W gas, S brake and reverse, A/D steer, Space handbrake; Shift/Ctrl lean. It's \"Keyboard driving\" on the Controls page; while the game runs, F10 → Controls too.
+1149|Download larp
+1150|larp's AMD Radeon build: FSR 4 / 3.1 and FSR frame generation.
+1151|larp's AMD build: FSR 4 / 3.1 and FSR frame generation
+1152|larp's Intel Arc test build
+1153|There's another dxgi.dll in larp's bin folder (another mod). Remove it first.
+1154|Rampa didn't make larp's bin\\streamline folder; leaving it alone.
+1155|larp's disk
+1156|No Windows package in larp's release.
+1157|Download larp-amd
+1158|Download larp-dilih
+1159|Checking larp-dilih release…
+1160|No zip package in larp-dilih release.
+1161|larp-dilih {tag} ready (includes DualSense, DLSS/memory and KBM fixes).
+1162|Downloading larp-dilih {tag} · {} / {} · {:.0}%
+1163|larp-dilih {tag} installed: {}
+1164|larp-dilih {tag} is already installed and selected.
+1165|The XeSS MFG card kicks you out of the game on larp-dilih: it won't install for now, and if installed Rampa turns it off at launch. On dilih use the eziogg bundle (XeMFG + OptiScaler) for frame generation.
+1166|Could not start larp.exe: {e}
+1167|mods folder
+1168|monitor on Intel
+1169|avg fps
+1170|mid-range: Potato or Performance
+1171|mid: fps drops in busy areas
+1172|average fps
+1173|auto-update off
+1174|the game starts when this is done
+1175|no game folder
+1176|controller mode
+1177|game version mismatch
+1178|players' average
+1179|applies in game instantly
+1180|applies on next game start
+1181|the game's own (30 fps)
+1182|oyunun çıkış boyutu · her port
+1183|packs.rpf is locked by another app (the game, a torrent client, or antivirus). Close it and try again.
+1184|Write permission denied on packs.rpf: the file is read-only or the folder requires Administrator rights. Run Rampa as Administrator and try again.
+1185|packs.rpf is locked by ({}): close it and try again.
+1186|bundled
+1187|paketler aranıyor…
+1188|score
+1189|your own
+1190|your measurement
+1191|not chosen
+1192|shader memory not set
+1193|no shaders · first start is long
+1194|{} free on the shader cache drive · needs {} GB
+1195|Could not restore shader-replace: {e}
+1196|system managed
+1197|system managed, but {} free on C: · needs ~20 GB to grow (else error 1455 crashes)
+1198|whichever you touched last
+1199|last exit failed
+1200|last session: {} freezes
+1201|last game, the game's own frame rate
+1202|latest version
+1203|latest version · out this week
+1204|last {} games · dark: worst 5%
+1205|looks fine
+1206|driver {}
+1207|borderline: smooth up to Performance
+1208|full support
+1209|not recognized, judged by memory: {}
+1210|community
+1211|community save
+1212|Could not delete tr_yama: {e}
+1213|Could not write truekeys.ini: {e}
+1214|This line isn't in truekeys.ini (the file was edited by hand or is old): {}
+1215|controls
+1216|english
+1217|mismatch found
+1218|vise-skate setup wizard opened ({}): pick your Skate 3 ISO, get the downloads, press Install. The first run takes 15-25 min; the card shows installed when done.
+1219|No files\\setup-gui.ps1 in the vise-skate zip; the release layout may have changed.
+1220|Could not start vodka.exe: {e}
+1221|Could not delete winmm.dll (is the game running?): {e}
+1222|about {:.0} fps
+1223|about {}
+1224|launch only
+1225|patch off
+1226|new
+1227|enough: up to Balanced
+1228|enough: no freezes expected
+1229|none
+1230|soft shadows
+1231|weak: Potato
+1232|weak: the CPU limits fps most
+1233|zip · unpacks when picked
+1234|{:.0} GB RAM
+1235|{:.0} GB RAM: this game wants 32 GB, expect occasional freezes.
+1236|{:.0} fps (your measurement)
+1237|{ad} is in use by another program (is the game running?). Close the game and try again.
+1238|Could not write {ad}: Windows denied access. The game folder may be protected (Windows Security → Controlled folder access: allow Rampa) or owned by another user; try running Rampa as administrator.
+1239|{ad} · on battery
+1240|{ad} · plugged in
+1241|{etiket} installed: {}
+1242|{etiket} {son} is already installed and selected.
+1243|Downloading {etiket} {tag} · {} / {} · {:.0}%
+1244|Asked {exe} to close.
+1245|{e} Starting the game anyway; it makes the missing shaders itself.
+1246|{plan} · Best performance
+1247|Could not write {rel} (game may be running): {e}
+1248|{sg_txt} · small (raises crash risk)
+1249|{s} · RX 6000 crash (roll back to 25.9.1)
+1250|{s} · RX 9000 shader crash (larp-amd.2 or different driver)
+1251|{s} · outdated (572.16+ recommended)
+1252|{tag} is already installed and selected.
+1253|{toplam}/{toplam} ready
+1254|{}  ·  {}:{:02} elapsed
+1255|{} MB · {} GB card
+1256|Expected mod files were not found in the {} archive.
+1257|Unpacked {}, {} is ready. Found the game too: press Play.
+1258|Unpacking {}…
+1259|{} isn't a Windows DLL.
+1260|{} free
+1261|{} free / {}
+1262|{} handles this in its own bindings.ini layout (install TrueKeys to change it here).
+1263|{} min
+1264|{} min · didn't reach the open world
+1265|{} freezes
+1266|{} files · last: {}
+1267|{}'s file is missing (another mod took its place). Remove the card and install it again.
+1268|{} added. Click it to switch.
+1269|{} enabled.
+1270|{} is not a valid Windows DLL file.
+1271|{} is not a valid Windows executable/DLL file.
+1272|{} temporarily disabled (files kept).
+1273|{} is ready ({}). Couldn't find the game: press Play and show its folder.
+1274|Downloading and verifying {}…
+1275|Unexpected file for {}: {ad}
+1276|No game_scarlett_master.exe in {}. Pick the game's main folder.
+1277|No larp in {} (bin\\larp.exe). Pick the folder you unpacked larp into, or install it with \"Download\".
+1278|{} threads
+1279|{} workers
+1280|{} removed.
+1281|{} removed; the original game files are back.
+1282|{} was off but showed as on: fixed its record
+1283|{} didn't close: together with frame generation it crashes the game at start. Close it from the system tray and press Play again.
+1284|Closed {}: together with frame generation it crashes the game at start. You can reopen it after playing.
+1285|Asked {} to close.
+1286|{} saves · last: {}
+1287|All {} checks passed.
+1288|{} installed
+1289|Found {} larp packages: pick the one to play with.
+1290|{} was removed from the list. Its saves were kept: {}
+1291|Mod updates available: {}
+1292|{} sessions
+1293|{} sessions · {} in the open world · avg {:.0} fps
+1294|{} ports · {} playable · from player tests, updated {}
+1295|{} h {} min
+1296|Copied {} lines to the clipboard.
+1297|{} selected and pinned (auto-update won't overwrite it). Press Play.
+1298|{} selected. It starts when you press PLAY.
+1299|{} selected: {} fps expected. Your old settings are in settings.ini.rampa-yedek.
+1300|{} will be deleted and can't be undone. Next start larp prepares every shader again: expect stutters again early on. Only clear it if your disk is full or the game keeps crashing after a larp update.
+1301|{} s ago
+1302|No matching archive in {} release.
+1303|Release {} has no {}.
+1304|{} OK
+1305|{} tests
+1306|{} key conflict(s) fixed automatically.
+1307|{} and the game are ready ({}). Press Play.
+1308|Could not write {}: {e}
+1309|{} {} + Intel XeSS 3.0.2 installed. Enable FSR 3.1/XeSS/DLSS upscaling with in-game FG off, then press {} → XeMFG standalone → 2x–6x.
+1310|{} {} installed (original larp.exe backed up). Shaders will rebuild once on first launch.
+1311|{} {} installed. Press {} in game.
+1312|{} {} installed. Keep Spotify desktop open (device: This computer), get in a car and pick Spotify Radio on the radio.
+1313|{} {} installed into the game folder. Toggle in game with {}; double-prompt guard is active automatically.
+1314|{} updated to {}; it was off and stays off.
+1315|{} · no effect on this console
+1316|{} · compiled shaders
+1317|{} · 16 GB or more is needed; keep the page file system managed and close other apps
+1318|{} · larp needs NVIDIA or AMD
+1319|{} · page file {}
+1320|{} · your measurement ({} sessions)
+1321|{} · last {} lines
+1322|{} · about {:.0}–{:.0} fps
+1323|{} is out
+1324|{} measurements; after a few more games the change shows here.
+1325|{} to fix
+1326|{} things to fix.
+1327|{} is currently {} that Rampa didn't install. {} uses the same dxgi.dll slot and the game loads only one: delete or rename that file first.
+1328|Chapter {} · {}
+1329|{}/s
+1330|{}/{toplam} · missing: {}
+1331|{}: {}. Applies the next time you start the game.
+1332|about {} min left
+1333|about {} h left
+1334|~{} s left
+1335|No key conflicts.
+1336|Fix conflicts
+1337|Çözünürlük
+1338|Resolution: {ad}. Applies the next time you start the game.
+1339|Çözünürlük: {}
+1340|UPSCALER / FG
+1341|RECOMMENDED
+1342|With the upscaler mode on Performance or Ultra performance the game renders small and is upscaled, so it looks soft. If your card can take it, pick Balanced or Quality; raising Sharpening in Graphics to 0.5-0.7 also helps.
+1343|Upscaling and frame generation
+1344|Upscaler DLLs
+1345|The upscaler is DLSS but your card doesn't support DLSS. Switch to FSR.
+1346|Cache
+1347|Import cache
+1348|Import cache copies compiled shaders from an older larp, Gimzzy or Vertex folder. Rampa updates are signed.
+1349|Cache imported: {} files ({}). Less shader compiling on next launch.
+1350|Could not copy cache: {e}
+1351|Cache cleared. Shaders will be prepared again on the next start.
+1352|Couldn't clear the cache: {e}
+1353|Clearing the cache…
+1354|Choose the old larp, Gimzzy or Vertex folder to import shader cache from
+1355|Install Kerosene first; ViceHook comes with it and the others use it.
+1356|Choose a larp or port folder on the Play page first.
+1357|Install VISE first; the others run inside it.
+1358|Pick the larp folder first
+1359|Choose the larp folder first (press Play, setup asks).
+1360|Choose the larp folder first.
+1361|Close the game first
+1362|Close the game first.
+1363|Close the game first: saves can't be changed while it runs.
+1364|Port first, then version. Your saves stay with every port.
+1365|Choose the port's exe first.
+1366|The shader cache of the earlier larp-dilih folder moved to this version ({}).
+1367|{} left in the previous version's folder moved to this one.
+1368|Every mod I suggest is installed.
+1369|Suggested mod
+1370|Recommended. Full support: presets, fps estimate, controls, Turkish patch, reports, updates.
+1371|Use the recommended
+1372|Custom
+1373|working
+1374|draws / frame
+1375|very low: Potato, textures two levels down
+1376|very low: frequent freezes, may not start
+1377|very weak: Potato preset, low fps
+1378|no data
+1379|close the game first
+1380|recommended · Rampa's layout
+1381|custom
+1382|FIRST START · PREPARING SHADERS
+1383|DOWNLOAD AND INSTALL
+1384|INSTALL · {}
+1385|DOWNLOADING · {}%
+1386|There are two looks; both do the same job. Your choice is saved; change it any time in Settings.
+1387|Both characters playable
+1388|Both
+1389|Both
+1390|First start is slow, it's preparing shaders
+1391|First launch: preparing shaders
+1392|Done once on the first start, then loaded from the cache. The game carries on by itself when it finishes.
+1393|Early on most freezes come from shader preparation and fade as you play. If they continue, RAM is the usual cause: this port is comfortable with 32 GB. The \"Why did it stutter?\" card on the Report page explains each freeze of your last session.
+1394|Signed update; your settings stay.
+1395|Download
+1396|The download doesn't match GitHub's digest; deleted it. Try again.
+1397|The download is incomplete or different ({} / {} bytes); deleted it. Try again.
+1398|The downloaded update is gone (an antivirus or cleanup may have removed it). Close and reopen Rampa to download it again.
+1399|Every download is checked against GitHub's digest
+1400|The downloaded save doesn't match GitHub's digest; not using it. Try again.
+1401|Downloading · {}%
+1402|Downloading · {} / {} · {:.0}%
+1403|Downloading… {}%
+1404|Download didn't start: {e}
+1405|Download stopped.
+1406|Couldn't reach the internet ({}).
+1407|Cancel
+1408|Cancel starts the game now: it makes what is missing itself, with some stutter. The next Play goes on where this stopped.
+1409|Cancelled.
+1410|Cancel and play
+1411|Good
+1412|Could not write the marker: {e}
+1413|CPU
+1414|CPU AVX2
+1415|Illegal CPU instruction (0xC000001D). This build requires AVX2 support on the processor.
+1416|The CPU is at its limit
+1417|Backup now
+1418|Restart now
+1419|Current
+1420|Now {:.0}% (Windows scale {:.0}%).
+1421|Now {:.0}%: made smaller to fit your screen.
+1422|Cannot delete the currently active larp package.
+1423|You're in controller mode: vehicles are driven with the pad. To play on the keyboard switch to Keyboard + mouse in Controls, then turn on Keyboard driving (W gas, S brake and reverse).
+1424|Now: {}. Your saves and mods come along.
+1425|These didn't download: {}. Check your connection and retry from System.
+1426|now
+1427|current
+1428|current
+1429|installed now
+1430|● {} people on Rampa right now · 
+1431|✓ DLSS 3x on
+1432|✓ DLSS frame generation on
+1433|✓ Using Rampa's layout
+1434|✓ shaders ready · {}
