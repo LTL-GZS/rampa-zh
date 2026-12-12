@@ -23,3 +23,5 @@ __pycache__/
 # canlı sayaç adresi ve herkese açık anahtarı (build.rs gömer, kaynak koda girmez)
 /.nabiz
 /bekci_durum.json
+
+/tuslar/Cargo.lock

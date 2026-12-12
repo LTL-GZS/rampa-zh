@@ -1,6 +1,0 @@
-CI: clone larp source so rampa_tuslar.dll (keyboard icon overlay + xinput1_4 mod loader) is built into the exe
-
-build.rs looks for ../larp-src next to the repo; without it the build silently
-degrades to an exe without the key-icon / mod-loader DLL. Clone larpcity/larp
-into the runner's parent workspace before compiling to keep feature parity
-with the official build.
