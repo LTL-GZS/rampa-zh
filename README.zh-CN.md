@@ -21,11 +21,16 @@
 ## 构建
 
 ```powershell
+# 完整体验（游戏内键盘按键图标 + xinput1_4 模组加载器）需要 larp 源码放在仓库同级：
+git clone --depth 1 https://github.com/larpcity/larp.git ..\larp-src
 cargo build --release --bin rampa
 ```
 
-产物：`target/release/rampa.exe`。仓库自带 `.github/workflows/derle.yml`，推送 `v*` 标签会自动
-编译、跑语言包校验并发布 zip。
+`build.rs` 会从 `..\larp-src\crates\larp-core` 编译 `rampa_tuslar.dll` 并把它整个嵌进 exe；没有
+`larp-src` 也能编译，但会静默降级成不带按键图标/模组加载器的版本。产物：`target/release/rampa.exe`。
+
+仓库自带 `.github/workflows/derle.yml`：推送 `v*` 标签会自动拉 larp 源码 → 校验语言包 →
+release 编译 → 打包 zip → 发 Release。
 
 中文界面用系统字体回退渲染（Slint 走 fontdb，会自动落到微软雅黑）；若某处出现方框，请反馈。
 
